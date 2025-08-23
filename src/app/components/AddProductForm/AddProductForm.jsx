@@ -84,9 +84,9 @@ const AddProductForm = () => {
             {...register("category")}
             className="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-amber-400"
           >
-            <option value="electronics">Electronics</option>
-            <option value="fashion">Fashion</option>
-            <option value="grocery">Grocery</option>
+            <option value="electronics">Pant</option>
+            <option value="fashion">Shirt</option>
+            <option value="grocery">T-Shirt</option>
           </select>
         </div>
 

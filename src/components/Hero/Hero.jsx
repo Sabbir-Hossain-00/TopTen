@@ -64,7 +64,7 @@ const Hero = () => {
           </div>
 
           <Link href="/all-products"
-            className={`btn shadow-none border-none bg-amber-500 text-black`}
+            className={`btn shadow-none rounded-lg border-none bg-amber-500 text-black`}
           >
             Explore Products
           </Link>
