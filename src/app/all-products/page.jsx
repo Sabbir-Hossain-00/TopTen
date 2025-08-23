@@ -25,8 +25,6 @@ export default function AllProducts() {
     fetchProducts();
   }, []);
 
-  if (loading) return <p className="text-center mt-10">Loading...</p>;
-
   return (
     <div className="container px-3 mx-auto p-6">
       <h2 className="text-2xl font-bold mb-4">All Products</h2>

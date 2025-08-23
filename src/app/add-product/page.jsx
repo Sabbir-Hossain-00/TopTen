@@ -13,13 +13,13 @@ const AddProduct = () => {
     }
   }, [status]);
 
-  if (status === "loading") {
-    return (
-      <div className="flex justify-center items-center h-[60vh]">
-        <p className="text-gray-500">Loading...</p>
-      </div>
-    );
-  }
+  // if (status === "loading") {
+  //   return (
+  //     <div className="flex justify-center items-center h-[60vh]">
+  //       <p className="text-gray-500">Loading...</p>
+  //     </div>
+  //   );
+  // }
 
   if (!session) {
     return null; // will auto-redirect

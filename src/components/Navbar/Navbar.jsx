@@ -17,9 +17,9 @@ export const Navbar = () => {
       </li>
     </>
   );
-  if(session.status === "loading"){
-    return <p>Loading...</p>
-  }
+  // if(session.status === "loading"){
+  //   return <p>Loading...</p>
+  // }
   return (
     <nav className="bg-base-100 shadow-sm">
       <div className="navbar container mx-auto px-3 ">
