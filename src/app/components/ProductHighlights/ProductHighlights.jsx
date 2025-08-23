@@ -11,7 +11,7 @@ export default async function ProductHighlights() {
   const products = await productCollection
     .find({})
     .sort({ createdAt: -1 }) // newest first
-    .limit(4)
+    .limit(5)
     .toArray();
 
   return (
@@ -27,7 +27,7 @@ export default async function ProductHighlights() {
       </div>
 
       {/* Cards Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 md:grid-cols-3 gap-8">
         {products.map((product) => (
           <div
             key={product._id.toString()}

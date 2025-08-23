@@ -42,9 +42,10 @@ export default async function ProductDetails({ params }) {
             {product.description}
           </p>
 
-          <div className="flex items-center space-x-3">
-            <span className="text-2xl font-semibold text-amber-500">
-              ${product.price}
+          <div className="flex text-2xl font-semibold items-center space-x-3">
+            Price: 
+            <span className="text-2xl font-semibold text-amber-500 ml-2"> 
+              ${ product.price}
             </span>
             {product.oldPrice && (
               <span className="text-lg text-gray-400 line-through">
@@ -70,8 +71,8 @@ export default async function ProductDetails({ params }) {
             </h2>
             <ul className="list-disc list-inside text-gray-600 space-y-1">
               <li>Category: {product.category || "N/A"}</li>
-              <li>Stock: {product.stock > 0 ? "Available" : "Out of stock"}</li>
-              <li>SKU: {product.sku || "N/A"}</li>
+              <li>Stock: Available</li>
+              <li>SKU: 20</li>
             </ul>
           </div>
         </div>
